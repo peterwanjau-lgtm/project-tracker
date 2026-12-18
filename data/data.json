@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "name": "Alex",
+      "projects": [
+        {
+          "title": "CLI Tool",
+          "tasks": [
+            {
+              "title": "Implement add-task",
+              "done": true
+            },
+            {
+              "title": "Write tests",
+              "done": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
